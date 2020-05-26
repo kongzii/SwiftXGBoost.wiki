@@ -1,10 +1,12 @@
 # XGBoost
 
-C API: https://xgboost.readthedocs.io/en/stable/dev/c\_\_api\_8h.html\#a197d1b017fe9e62785b82397eb6bb17c
+XGBoost
 
 ``` swift
 public class XGBoost
 ```
+
+C API: https://xgboost.readthedocs.io/en/stable/dev/c\_\_api\_8h.html
 
 ## Initializers
 

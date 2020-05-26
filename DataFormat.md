@@ -10,14 +10,14 @@ public enum DataFormat
 
 ## Enumeration Cases
 
-### `csv`
-
-``` swift
-case csv
-```
-
 ### `binary`
 
 ``` swift
 case binary
+```
+
+### `csv`
+
+``` swift
+case csv
 ```
