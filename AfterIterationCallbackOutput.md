@@ -6,14 +6,14 @@ public enum AfterIterationCallbackOutput
 
 ## Enumeration Cases
 
-### `stop`
-
-``` swift
-case stop
-```
-
 ### `next`
 
 ``` swift
 case next
+```
+
+### `stop`
+
+``` swift
+case stop
 ```
