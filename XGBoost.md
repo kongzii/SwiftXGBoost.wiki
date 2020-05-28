@@ -62,6 +62,12 @@ var pointee: BoosterHandle?
 
 ## Methods
 
+### `saveImportanceGraph(fileName:featureMap:importance:label:title:xAxisLabel:yAxisLabel:maxNumberOfFeatures:graphOrientation:enableGrid:size:renderer:)`
+
+``` swift
+public func saveImportanceGraph(fileName: String, featureMap: String = "", importance: Importance = .weight, label: String = "Feature importance", title: String = "Feature importance", xAxisLabel: String = "Score", yAxisLabel: String = "Features", maxNumberOfFeatures: Int? = nil, graphOrientation: BarGraph<String, Float>.GraphOrientation = .horizontal, enableGrid: Bool = true, size: Size = Size(width: 1000, height: 660), renderer: Renderer = AGGRenderer()) throws
+```
+
 ### `registerLogCallback(_:)`
 
 ``` swift
