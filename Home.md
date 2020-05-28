@@ -1,6 +1,7 @@
 # Types
 
-  - [Data](/Data)
+  - [Data](/Data):
+    Data class used with XGBoost.
   - [AfterIterationCallbackOutput](/AfterIterationCallbackOutput)
   - [FeatureType](/FeatureType)
   - [ModelFormat](/ModelFormat)
