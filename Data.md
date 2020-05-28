@@ -154,81 +154,183 @@ The shape of data, i.e. (rowCount(), columnCount()).
 
 ### `slice(indexes:newName:allowGroups:)`
 
+Slice and return a new Data that only contains `indexes`.
+
 ``` swift
 public func slice(indexes: [Int], newName: String? = nil, allowGroups: Bool = false) throws -> Data
 ```
 
+#### Parameters
+
+  - indexes: - indexes: Array of indices to be selected.
+  - newName: - newName: New name of the returned Data.
+  - allowGroups: - allowGroups: Allow slicing of a matrix with a groups attribute.
+
+#### Returns
+
+A new data class containing only selected indexes.
+
 ### `slice(indexes:newName:allowGroups:)`
+
+Slice and return a new Data that only indexes from given range..
 
 ``` swift
 public func slice(indexes: Range<Int>, newName: String? = nil, allowGroups: Bool = false) throws -> Data
 ```
 
+#### Parameters
+
+  - indexes: - indexes: Range of indices to be selected.
+  - newName: - newName: New name of the returned Data.
+  - allowGroups: - allowGroups: Allow slicing of a matrix with a groups attribute.
+
+#### Returns
+
+A new data class containing only selected indexes.
+
 ### `setUIntInfo(field:values:)`
+
+Set uint type property into the DMatrixHandle.
 
 ``` swift
 public func setUIntInfo(field: String, values: [UInt32]) throws
 ```
 
+#### Parameters
+
+  - field: - field: The field name of the information.
+  - values: - values: The array of data to be set.
+
 ### `setFloatInfo(field:values:)`
+
+Set float type property into the DMatrixHandle.
 
 ``` swift
 public func setFloatInfo(field: String, values: [Float]) throws
 ```
 
+#### Parameters
+
+  - field: - field: The field name of the information.
+  - values: - values: The array of data to be set.
+
 ### `getUIntInfo(field:)`
+
+Get unsigned integer property from the DMatrixHandle.
 
 ``` swift
 public func getUIntInfo(field: UIntField) throws -> [UInt32]
 ```
 
+#### Parameters
+
+  - field: - field: The field name of the information.
+
+#### Returns
+
+An array of unsigned integer information of the data.
+
 ### `getFloatInfo(field:)`
+
+Get float property from the DMatrixHandle.
 
 ``` swift
 public func getFloatInfo(field: FloatField) throws -> [Float]
 ```
 
+#### Parameters
+
+  - field: - field: The field name of the information.
+
+#### Returns
+
+An array of float information of the data.
+
 ### `set(field:values:)`
+
+Set uint type property into the DMatrixHandle.
 
 ``` swift
 public func set(field: UIntField, values: [UInt32]) throws
 ```
 
+#### Parameters
+
+  - field: - field: The field name of the information.
+  - values: - values: The array of data to be set.
+
 ### `set(field:values:)`
+
+Set float type property into the DMatrixHandle.
 
 ``` swift
 public func set(field: FloatField, values: [Float]) throws
 ```
 
+#### Parameters
+
+  - field: - field: The field name of the information.
+  - values: - values: The array of data to be set.
+
 ### `set(label:)`
+
+Set float type property named "label" into the DMatrixHandle.
 
 ``` swift
 public func set(label: [Float]) throws
 ```
 
+#### Parameters
+
+  - label: - label: The array of labels to be set.
+
 ### `set(weight:)`
+
+Set float type property named "weight" into the DMatrixHandle.
 
 ``` swift
 public func set(weight: [Float]) throws
 ```
 
+#### Parameters
+
+  - label: - label: The array of weights to be set.
+
 ### `set(baseMargin:)`
+
+Set float type property named "base\_margin" into the DMatrixHandle.
 
 ``` swift
 public func set(baseMargin: [Float]) throws
 ```
 
+#### Parameters
+
+  - label: - label: The array of values to be set.
+
 ### `set(group:)`
+
+Set uint type property named "group" into the DMatrixHandle.
 
 ``` swift
 public func set(group: [UInt32]) throws
 ```
 
+#### Parameters
+
+  - label: - label: The array of values to be set.
+
 ### `set(features:)`
+
+Save names and types of features.
 
 ``` swift
 public func set(features: [Feature]?) throws
 ```
+
+#### Parameters
+
+  - features: - features: Optional array of features.
 
 ### `label()`
 
@@ -236,11 +338,19 @@ public func set(features: [Feature]?) throws
 public func label() throws -> [Float]
 ```
 
+#### Returns
+
+An array of label information of the data.
+
 ### `weight()`
 
 ``` swift
 public func weight() throws -> [Float]
 ```
+
+#### Returns
+
+An array of weight information of the data.
 
 ### `baseMargin()`
 
@@ -248,14 +358,26 @@ public func weight() throws -> [Float]
 public func baseMargin() throws -> [Float]
 ```
 
+#### Returns
+
+An array of base margin information of the data.
+
 ### `group()`
 
 ``` swift
 public func group() throws -> [UInt32]
 ```
 
+#### Returns
+
+An array of group information of the data.
+
 ### `features()`
 
 ``` swift
 public func features() throws -> [Feature]
 ```
+
+#### Returns
+
+Features of data, generates universal names if not previously set by user.
