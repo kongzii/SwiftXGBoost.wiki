@@ -64,9 +64,26 @@ var pointee: BoosterHandle?
 
 ### `saveImportanceGraph(fileName:featureMap:importance:label:title:xAxisLabel:yAxisLabel:maxNumberOfFeatures:graphOrientation:enableGrid:size:renderer:)`
 
+Saves plot with importance based on fitted trees.
+
 ``` swift
 public func saveImportanceGraph(fileName: String, featureMap: String = "", importance: Importance = .weight, label: String = "Feature importance", title: String = "Feature importance", xAxisLabel: String = "Score", yAxisLabel: String = "Features", maxNumberOfFeatures: Int? = nil, graphOrientation: BarGraph<String, Float>.GraphOrientation = .horizontal, enableGrid: Bool = true, size: Size = Size(width: 1000, height: 660), renderer: Renderer = AGGRenderer()) throws
 ```
+
+#### Parameters
+
+  - fileName: - fileName: File where graph will be saved, .png extension will be added.
+  - featureMap: - featureMap: Path to the feature map, if provided, replaces default f0, f1, ... feature names.
+  - importance: - importance: Type of importance to plot.
+  - label: - label: Label of graph.
+  - title: - title: Title of graph.
+  - xAxisLabel: - xAxisLabel: Label of X-axis.
+  - yAxisLabel: - yAxisLabel: Label of Y-axis.
+  - maxNumberOfFeatures: - maxNumberOfFeatures: Maximum number of top features displayed on plot. If None, all features will be displayed.
+  - graphOrientation: - graphOrientation: Orientaton of ploted graph.
+  - enableGrid: - enableGrid: urn the axes grids on or off.
+  - size: - size: Size of ploted graph.
+  - renderer: - renderer: Renderer to use.
 
 ### `registerLogCallback(_:)`
 
