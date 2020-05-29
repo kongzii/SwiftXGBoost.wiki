@@ -16,7 +16,7 @@ which is optimized for both memory efficiency and training speed.
 Initialize Data with an existing DMatrixHandle pointer.
 
 ``` swift
-public init(name: String, features: [Feature]? = nil, dmatrix: UnsafeMutablePointer<DMatrixHandle?>) throws
+public init(name: String, features: [Feature]? = nil, dmatrix: DMatrixHandle?) throws
 ```
 
 #### Parameters
@@ -110,16 +110,10 @@ var _features: [Feature]?
 
 ### `dmatrix`
 
-``` swift
-var dmatrix: UnsafeMutablePointer<DMatrixHandle?>
-```
-
-### `pointee`
-
 Pointer to underlying DMatrixHandle.
 
 ``` swift
-var pointee: DMatrixHandle?
+let dmatrix: DMatrixHandle?
 ```
 
 ## Methods
