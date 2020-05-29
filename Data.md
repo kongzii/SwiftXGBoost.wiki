@@ -66,6 +66,32 @@ public init(name: String, file: String, format: DataFormat = .csv, features: [Fe
   - silent: - silent: Whether print messages during construction.
   - fileQuery: - fileQuery: Additional parameters that will be appended to the file path as query.
 
+### `init(name:from:label:weight:baseMargin:features:missingValue:threads:)`
+
+<dl>
+<dt><code>canImport(TensorFlow)</code></dt>
+<dd>
+
+Initialize Data from Tensor.
+
+``` swift
+public convenience init(name: String, from values: Tensor<Float>, label: [Float]? = nil, weight: [Float]? = nil, baseMargin: [Float]? = nil, features: [Feature]? = nil, missingValue: Float = Float.greatestFiniteMagnitude, threads: Int = 0) throws
+```
+
+#### Parameters
+
+  - name: - name: Name of dataset.
+  - from: - from: 2D Tensor to get values from.
+  - label: - label: Array of labels for data.
+  - weight: - weight: Weight for each instance.
+  - baseMargin: - baseMargin: Set base margin of booster to start from.
+  - features: - features: Names and types of features.
+  - missingValue: - missingValue: Value in the input data which needs to be present as a missing value.
+  - threads: - threads: Number of threads to use for loading data when parallelization is applicable. If 0, uses maximum threads available on the system.
+
+</dd>
+</dl>
+
 ## Properties
 
 ### `name`
