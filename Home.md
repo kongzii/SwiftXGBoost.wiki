@@ -2,7 +2,7 @@
 
   - [Data](https://github.com/kongzii/SwiftXGBoost/wiki/Data):
     Data class used with XGBoost.
-  - [AfterIterationCallbackOutput](/AfterIterationCallbackOutput)
+  - [AfterIterationCallbackOutput](https://github.com/kongzii/SwiftXGBoost/wiki/AfterIterationCallbackOutput)
   - [FeatureType](https://github.com/kongzii/SwiftXGBoost/wiki/FeatureType):
     Type of feature.
   - [ModelFormat](https://github.com/kongzii/SwiftXGBoost/wiki/ModelFormat):
