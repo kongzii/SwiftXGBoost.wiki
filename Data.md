@@ -38,6 +38,7 @@ public init(name: String, values: [Float], shape: Shape, label: [Float]? = nil, 
   - name: - name: Name of dataset.
   - values: - values: Values source.
   - shape: - shape: Shape of resulting DMatrixHandle.
+  - label: - label: Array of labels for data.
   - weight: - weight: Weight for each instance.
   - baseMargin: - baseMargin: Set base margin of booster to start from.
   - features: - features: Names and types of features.
