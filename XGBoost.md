@@ -16,7 +16,7 @@ training, prediction and evaluation.
 Initialize XGBoost with an existing BoosterHandle pointer.
 
 ``` swift
-public init(booster: UnsafeMutablePointer<BoosterHandle?>)
+public init(booster: BoosterHandle?)
 ```
 
 #### Parameters
@@ -67,8 +67,10 @@ var type: Booster?
 
 ### `booster`
 
+Pointer to underlying BoosterHandle.
+
 ``` swift
-let booster: UnsafeMutablePointer<BoosterHandle?>
+let booster: BoosterHandle?
 ```
 
 ### `systemLibraryVersion`
@@ -77,14 +79,6 @@ Version of underlying XGBoost system library.
 
 ``` swift
 var systemLibraryVersion: Version
-```
-
-### `pointee`
-
-Pointer to underlying BoosterHandle.
-
-``` swift
-var pointee: BoosterHandle?
 ```
 
 ## Methods
