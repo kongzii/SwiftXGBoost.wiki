@@ -1,5 +1,8 @@
 # FloatField
 
+Predefined names of float fields settable in Data.
+You can set also another fields using method accepting strings.
+
 ``` swift
 public enum FloatField
 ```

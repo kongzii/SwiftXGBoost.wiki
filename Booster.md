@@ -1,5 +1,7 @@
 # Booster
 
+Booster types supported by XGBoost
+
 ``` swift
 public enum Booster
 ```

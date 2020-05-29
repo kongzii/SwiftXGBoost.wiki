@@ -1,5 +1,7 @@
 # ModelFormat
 
+Currently supported model formats.
+
 ``` swift
 public enum ModelFormat
 ```
@@ -10,14 +12,14 @@ public enum ModelFormat
 
 ## Enumeration Cases
 
-### `json`
-
-``` swift
-case json
-```
-
 ### `text`
 
 ``` swift
 case text
+```
+
+### `json`
+
+``` swift
+case json
 ```

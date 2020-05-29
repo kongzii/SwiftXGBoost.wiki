@@ -1,5 +1,7 @@
 # FeatureType
 
+Type of feature.
+
 ``` swift
 public enum FeatureType
 ```

@@ -1,5 +1,7 @@
 # DataFormat
 
+Currently supported data formats.
+
 ``` swift
 public enum DataFormat
 ```
@@ -10,14 +12,14 @@ public enum DataFormat
 
 ## Enumeration Cases
 
-### `binary`
-
-``` swift
-case binary
-```
-
 ### `csv`
 
 ``` swift
 case csv
+```
+
+### `binary`
+
+``` swift
+case binary
 ```
