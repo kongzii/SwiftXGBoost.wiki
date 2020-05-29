@@ -19,7 +19,7 @@
   - [Booster](/Booster):
     Booster types supported by XGBoost
   - [XGBoost](/XGBoost):
-    XGBoost
+    XGBoost model.
 
 # Global Typealiases
 
