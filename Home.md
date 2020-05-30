@@ -1,1 +1,1 @@
-Welcome to the SwiftXGBoost wiki!
+Documentation was moved to the [Github Pages](https://kongzii.github.io/SwiftXGBoost/).
