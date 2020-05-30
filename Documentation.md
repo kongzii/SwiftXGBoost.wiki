@@ -1,0 +1,1 @@
+Documentation was moved to the [Github Pages](https://kongzii.github.io/SwiftXGBoost/).
